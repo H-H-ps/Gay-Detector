@@ -1,0 +1,71 @@
+export const RAINBOW = ['#FF0000', '#FF7F00', '#FFFF00', '#00FF00', '#0000FF', '#8B00FF', '#FF69B4'];
+export const BW = ['#FFFFFF', '#000000'];
+
+export const STRINGS = {
+  en: {
+    title: 'GAY\nDETECTOR',
+    subtitle: 'Point the camera at the subject\nand press scan to begin',
+    scanBtn: 'SCAN',
+    options: 'Options',
+    scanning: 'SCANNING...',
+    analyzing: 'Analyzing...',
+    tapHint: 'Tap to scan again',
+    language: 'Language',
+    arabic: 'Arabic',
+    english: 'English',
+    gaySub: 'HE EATS IT',
+    notGaySub: "HE DOESN'T EAT IT",
+    about: 'About',
+    privacy: 'Privacy Policy',
+    done: '✓ Done',
+    // About modal
+    developer: 'H&H Development',
+    contactText: 'This app is not real. For more apps or to contact us on Facebook:',
+    officialPage: 'Official Page',
+    hassan: 'Hassan',
+    hazem: 'Hazem',
+    fbError: 'Could not open link. Please make sure Facebook is installed.',
+    // Privacy modal
+    privacyTitle: 'Privacy Policy',
+    privacyPoints: [
+      'This app is for entertainment purposes only and does not contain any real detection technology.',
+      'The app does not collect, store, or share any personal data from users.',
+      'The camera is used solely to display a live preview and does not capture or analyze any images.',
+      'All results are completely random and do not reflect reality in any way.',
+      'H&H is not responsible for any inappropriate use of this application.',
+    ],
+  },
+  ar: {
+    title: 'كاشف\nالمثليين',
+    subtitle: 'وجّه الكاميرا نحو الشخص\nثم اضغط مسح للبدء',
+    scanBtn: 'مسح',
+    options: 'خيارات',
+    scanning: '...جاري المسح',
+    analyzing: '...جاري التحليل',
+    tapHint: 'اضغط للمسح مجدداً',
+    language: 'اللغة',
+    arabic: 'عربي',
+    english: 'إنجليزي',
+    gaySub: 'بياكلو',
+    notGaySub: 'ما بياكلو',
+    about: 'عن التطبيق',
+    privacy: 'سياسة الخصوصية',
+    done: '✓ تم',
+    // About modal
+    developer: 'تطوير H&H',
+    contactText: 'هذا التطبيق غير حقيقي ، وللمزيد من التطبيقات او للتواصل على فيسبوك:',
+    officialPage: 'الصفحة الرسمية',
+    hassan: 'حسن',
+    hazem: 'حازم',
+    fbError: 'تعذر فتح الرابط، يرجى التأكد من تثبيت تطبيق فيسبوك',
+    // Privacy modal
+    privacyTitle: 'سياسة الخصوصية',
+    privacyPoints: [
+      'هذا التطبيق مخصص للترفيه فقط ولا يحتوي على أي تقنية حقيقية للكشف عن أي شيء.',
+      'لا يقوم التطبيق بجمع أو تخزين أو مشاركة أي بيانات شخصية للمستخدمين.',
+      'الكاميرا تُستخدم فقط لعرض الصورة المباشرة وليس لالتقاط أو تحليل أي صورة.',
+      'جميع النتائج عشوائية تماماً ولا تعكس الواقع بأي شكل من الأشكال.',
+      'H&H غير مسؤولة عن أي استخدام غير لائق لهذا التطبيق.',
+    ],
+  },
+};
